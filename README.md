@@ -11,6 +11,8 @@ I'm a Frontend developer with React ♥ & NextJs.
 - 💻 I’m currently working @ [Okapii](https://www.okapii.com/)
 - 🌱 I’m currently working with [React](https://react.dev/) & [next](https://nextjs.org/)
 
+✉️nahuelefrias00@gmail.com
+
 # Languages and Tools
 
 <code><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" style="max-width: 100%; height: auto; max-height: 20px;"></a></code>
